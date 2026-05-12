@@ -1,16 +1,18 @@
-## Hi there 👋
+# Ebubechukwu Paul
 
-<!--
-**paulETL/paulETL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Engineer focused on ETL pipelines, orchestration, and cloud-based data workflows.
 
-Here are some ideas to get you started:
+## Tech Stack
+- Python
+- SQL
+- Apache Airflow
+- AWS
+- Docker
+- PostgreSQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+Building scalable end-to-end data pipelines and analytics infrastructure.
+
+## Connect
+- LinkedIn
+- X/Twitter
