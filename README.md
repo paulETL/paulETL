@@ -6,6 +6,12 @@ Data Engineer focused on ETL pipelines, orchestration, and cloud-based data work
 - Python
 - SQL
 - Apache Airflow
+- Apache Flink
+- Kafka
+- Redpanda
+- Spark
+- DBT
+- Azure
 - AWS
 - Docker
 - PostgreSQL
